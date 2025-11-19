@@ -1,0 +1,2 @@
+nama = "Adam"
+print(nama)
